@@ -1,11 +1,11 @@
 ---
 title: 付款成功但余额没动：找客服之前自己先查什么
-description: 订单已付、控制台余额不变时，按订单、链上哈希、账号标识和五家云费用入口自查，准备好材料再联系，避免重复付款。
+description: 充值或代充值后订单已付、控制台余额不变时，按订单、链上哈希、账号标识和五家云费用入口自查，准备好材料再联系，避免重复付款。
 ---
 
 # 付款成功但余额没动：找客服之前自己先查什么
 
-钱已经从交易所或钱包转出去了，订单也可能显示付过了，可是打开阿里云国际、腾讯云国际或 AWS 控制台，余额或额度还是原来的数。这时候最容易做的两件错事是：再付一笔，或者立刻把密码截图发给客服。先自己过一遍下面几项，多数情况能分清是延迟、看错位置，还是真的需要人工介入。
+钱已经从交易所或钱包转出去了，订单也可能显示付过了，可是打开阿里云国际账号、腾讯云国际账号或 AWS 的控制台，余额或额度还是原来的数。这时候最容易做的两件错事是：再付一笔，或者立刻把密码截图发给客服。先自己过一遍下面几项，多数情况能分清是延迟、看错位置，还是真的需要人工介入。
 
 ## 先分清三层状态
 
@@ -27,7 +27,7 @@ description: 订单已付、控制台余额不变时，按订单、链上哈希�
    - 腾讯云国际：Billing Center → Account Info / Transactions；不同充值方式到账时间不同，见 [Top-up Process Instructions](https://www.tencentcloud.com/document/product/555/11319)
    - AWS：Billing → Credits，新 credit 显示可能有延迟，见 [Applying AWS credits](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-credits.html)
    - Azure：Cost Management + Billing，选对 billing scope 后看 Azure credits，见 [Track Azure credit balance](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/credits/mca-check-azure-credits-balance)
-   - Google Cloud：选对 Cloud Billing account 再查入账
+   - 谷歌云（Google Cloud）：选对 Cloud Billing account 再查入账
 5. **当前登录身份有没有财务权限。** 普通子用户经常进不了计费中心，换有权限的账号再看。
 
 ## 联系办理方时带什么

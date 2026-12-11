@@ -1,6 +1,6 @@
 ---
 title: AWS、Azure、Google Cloud 开户时容易忽略的事
-description: 欧美三家云开户后最常卡住的地方是配额和审批：AWS 新账号配额低，Azure OpenAI 要单独申请，Vertex AI 也有地区和配额限制。
+description: 欧美三家云开户后最常卡住的地方是配额和审批：AWS 新账号配额低，Azure OpenAI 要单独申请，谷歌云的 Vertex AI 也有地区和配额限制。
 ---
 
 # AWS、Azure、Google Cloud 开户时容易忽略的事
@@ -25,11 +25,11 @@ Azure 的「开户」其实是开订阅，订阅类型不同，能开的服务�
 
 所以 Azure 一般不适合直接下单，先把计划用的服务、地区和月用量列出来，再由顾问评估。[Azure 开户与充值](https://www.clouddage.com/platforms/azure) 页列了需要提供哪些信息。
 
-## Google Cloud：结算账户和项目是两层
+## 谷歌云（Google Cloud）：结算账户和项目是两层
 
 Google Cloud 的钱挂在结算账户上，资源建在项目里，一个结算账户可以挂多个项目。充值、看账单时认的是结算账户 ID，见 [Find a Cloud Billing account ID](https://cloud.google.com/billing/docs/how-to/find-billing-account-id)。用 Vertex AI 调用 Gemini 时，同样有按地区、按模型的配额，见 [Generative AI quotas](https://cloud.google.com/vertex-ai/generative-ai/docs/quotas)。
 
-Google Cloud 和 Azure 一样走顾问办理，办理前要准备的信息写在 [Google Cloud 开户与充值](https://www.clouddage.com/platforms/google-cloud) 页。
+谷歌云和 Azure 一样走顾问办理，办理前要准备的信息写在 [Google Cloud 开户与充值](https://www.clouddage.com/platforms/google-cloud) 页。
 
 ## 想用大模型服务的，先过一遍清单
 
